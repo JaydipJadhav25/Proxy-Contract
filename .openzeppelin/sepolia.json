@@ -1,0 +1,60 @@
+{
+  "manifestVersion": "3.2",
+  "proxies": [
+    {
+      "address": "0x7651f51117535C8B8025fa4aED8C2923991dD2D0",
+      "txHash": "0x951208ed60e1de90781d6a129a16b4f431390a85f85758f1c43d628194545c65",
+      "kind": "transparent"
+    }
+  ],
+  "impls": {
+    "e28a3faf2050bad9fc094bce205826ea5664757bc753f9da259f9d7ecc6d1a73": {
+      "address": "0xdb9ec73bb3a89D95F21BD35F6bB4dd85074E99f3",
+      "txHash": "0xaab30deced0ed9d70d8cdff0960ef1ef963cda60ed82d973f726df9a16d692c5",
+      "layout": {
+        "solcVersion": "0.8.24",
+        "storage": [
+          {
+            "label": "value",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint256",
+            "contract": "Box",
+            "src": "contracts\\Box.sol:5"
+          }
+        ],
+        "types": {
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {}
+      }
+    },
+    "fdce5c363dca880ba00e94784a8a4cdd8117b768345cd3eeab5db2e11cabba17": {
+      "address": "0x8A2b5FEBEE97dffC30d7A43Bfe723afa9039D197",
+      "txHash": "0x113aa918f0fe01a83e823f3dc128edcaa0c99ff1717edadeeb92c98e4c2c7919",
+      "layout": {
+        "solcVersion": "0.8.24",
+        "storage": [
+          {
+            "label": "value",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint256",
+            "contract": "BoxV2",
+            "src": "contracts\\BoxV2.sol:6"
+          }
+        ],
+        "types": {
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          }
+        },
+        "namespaces": {}
+      }
+    }
+  }
+}
